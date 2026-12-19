@@ -24,3 +24,12 @@ avg>=8/no axis<7, Docker-terminal golden anchor, no full render/build before
 proof frame passes, predicted-vs-owner-verdict ledger. Openings: 5–8 candidates,
 muted first-2s topic+stakes+open question. Every transition declares intentional
 SFX or deliberate silence with reason in the SFX ledger; QC fails missing declarations.
+
+## Abdo Builds Things skills in this pipeline (owner order 2026-12-19)
+
+Extracted by studying the Abdo Builds Things channel; canonical source: https://github.com/moaazroushdy/abdo-builds-things-skills (money figures there are the creator's claims pre-expenses, never profit promises). Invoke each skill at its pipeline stage, not as parked files:
+
+- `skills/abdo-builds-things/build-for-one-real-person/SKILL.md` — discovery/MVP scope: one real person, scattered-data pain, silent test before scaling.
+- `skills/abdo-builds-things/agent-qc-before-delivery/SKILL.md` — pre-delivery gate: contact sheet, reference comparison, invented-items file before owner sees output.
+
+Hard gates stay: approved start/proof frame before render, agent QC before delivery, break-even math before production spend, no invented numbers.
