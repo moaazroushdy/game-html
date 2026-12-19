@@ -15,3 +15,12 @@ marginal gain/noise, evaluator disagreement, or cap — never very long loops.
 - **Stage map:** core loop → controls → level/mechanic → visual/audio → difficulty → final playable whole
 - **Every existing skill** carries a skill-specific Bounded Hill-Climb Contract.
 - **Ledger:** `docs/hill-climb-ledger.md`.
+
+## First-Time-Right Art (owner order 2026-12-19)
+Mandatory before any art/visual production in this repo: read and apply
+`docs/FIRST_TIME_RIGHT_ART.md` — style bible + proof frame, 5–8 art-direction
+candidates screened to beam 3, blind pairwise finalists, beauty rubric
+avg>=8/no axis<7, Docker-terminal golden anchor, no full render/build before
+proof frame passes, predicted-vs-owner-verdict ledger. Openings: 5–8 candidates,
+muted first-2s topic+stakes+open question. Every transition declares intentional
+SFX or deliberate silence with reason in the SFX ledger; QC fails missing declarations.
